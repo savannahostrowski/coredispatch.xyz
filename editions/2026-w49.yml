@@ -98,9 +98,9 @@ items:
 - section: pep_updates
   title: 'PEP 824: Add the `None`-coalescing operator `??`'
   url: https://peps.python.org/pep-0824/
-  summary: Conditionally accepted
   source: manual
   metadata:
+    status: Conditionally Accepted
     decision_url: https://discuss.python.org/t/109161/93
 - section: pep_updates
   title: 'PEP 847: Problem details for the Simple Repository API'
