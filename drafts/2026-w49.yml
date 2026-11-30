@@ -1,0 +1,307 @@
+number: 13
+title: 'Core Dispatch #13'
+slug: 2026-w49
+period_start: '2026-11-06'
+period_end: '2026-11-30'
+editorial_notes: |
+  Welcome back to Core Dispatch! This edition covers November 6 through November 30,
+  2026. We released [Python 3.16.0 alpha 2](https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/)
+  on November 10, with alpha 3 due December 15. Python 3.14.11 and 3.15.3 are
+  scheduled for December 8.
+
+  The Steering Council [announced it would accept PEP 824](https://discuss.python.org/t/109161/93)
+  once `??=` is removed from the proposal. The `??` operator uses the value on
+  the right if the value on the left is `None`.
+  The Packaging Council [accepted PEP 847](https://discuss.python.org/t/108996/31)
+  to standardize error responses from package indexes. [PEP 671](https://discuss.python.org/t/110297)
+  is back for discussion with its proposal for function defaults evaluated at call time.
+
+  On CPython's main branch, `isinstance()` and `issubclass()` checks against
+  abstract base classes are faster, and they scale better across threads in
+  free-threaded builds.
+
+  So far, [nine candidates have been nominated for the 2027 Steering Council](https://discuss.python.org/c/core-dev/steering-council-nominations/21).
+  Nominations close November 30 Anywhere on Earth (AoE), and voting runs December 2–16.
+
+  Please test your projects with Python 3.16.0 alpha 2 and
+  [file any CPython issues](https://github.com/python/cpython/issues) you find.
+credits:
+- name: Savannah Ostrowski
+  url: https://github.com/savannahostrowski
+items:
+- section: upcoming_releases
+  title: Python 3.14.11
+  url: https://peps.python.org/pep-0745/
+  summary: Dec 08
+  source: release_schedule
+  metadata:
+    date: '2026-12-08'
+- section: upcoming_releases
+  title: Python 3.15.3
+  url: https://peps.python.org/pep-0790/
+  summary: Dec 08
+  source: release_schedule
+  metadata:
+    date: '2026-12-08'
+- section: upcoming_releases
+  title: Python 3.16.0 alpha 3
+  url: https://peps.python.org/pep-0826/
+  summary: Dec 15
+  source: release_schedule
+  metadata:
+    date: '2026-12-15'
+- section: official_news
+  title: Python 3.16.0 alpha 2 is now available
+  url: https://blog.python.org/2026/11/python-3160-alpha-2-is-now-available/
+  summary: By Savannah Ostrowski
+  source: python_blog
+  metadata:
+    author: Savannah Ostrowski
+- section: official_news
+  title: The PSF reopens its grants program with two funding rounds a year
+  url: https://pyfound.blogspot.com/2026/11/reopening-psf-grants-program-with-twice.html
+  summary: By Marie Nordin
+  source: python_blog
+  metadata:
+    author: Marie Nordin
+- section: official_news
+  title: PyPI tightens checks for uploaded distributions
+  url: https://blog.pypi.org/posts/2026-11-18-stricter-checks-for-uploaded-sdists/
+  summary: By William Woodruff
+  source: python_blog
+  metadata:
+    author: William Woodruff
+- section: official_news
+  title: PyPI rolls out redesigned project pages with clearer security information
+  url: https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/
+  summary: By Nicole Harris
+  source: python_blog
+  metadata:
+    author: Nicole Harris
+- section: official_news
+  title: How the PSF reduced risky GitHub Actions triggers across its repositories
+  url: https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html
+  summary: By Mike Fiedler and Seth Larson
+  source: python_blog
+  metadata:
+    author: Mike Fiedler, Seth Larson
+- section: pep_updates
+  title: 'PEP 824: Add the `None`-coalescing operator `??`'
+  url: https://peps.python.org/pep-0824/
+  summary: Conditionally accepted
+  source: manual
+  metadata:
+    decision_url: https://discuss.python.org/t/109161/93
+- section: pep_updates
+  title: 'PEP 847: Problem details for the Simple Repository API'
+  url: https://peps.python.org/pep-0847/
+  source: manual
+  metadata:
+    status: Accepted
+    pr_url: https://github.com/python/peps/pull/5239
+    decision_url: https://discuss.python.org/t/108996/31
+- section: pep_updates
+  title: 'PEP 852: Asynchronous functions in the C API'
+  url: https://peps.python.org/pep-0852/
+  source: peps
+  metadata:
+    status: New
+    pr_url: https://github.com/python/peps/pull/5217
+- section: pep_updates
+  title: 'PEP 8108: Steering Council election for the 2027 term'
+  url: https://peps.python.org/pep-8108/
+  source: peps
+  metadata:
+    status: New
+    pr_url: https://github.com/python/peps/pull/5228
+- section: steering_council
+  title: 2027 Steering Council election dates
+  url: https://discuss.python.org/t/steering-council-nominations-are-now-open-2027-term/110139
+  summary: Voting runs December 2–16 AoE
+  source: discourse
+- section: steering_council
+  title: 2026-10-15 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-10-15-python-steering-council-meeting-summary/110275
+  source: discourse
+- section: steering_council
+  title: 2026-10-08 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-10-08-python-steering-council-meeting-summary/110194
+  source: discourse
+- section: steering_council
+  title: 2026-10-01 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-10-01-python-steering-council-meeting-summary/110190
+  source: discourse
+- section: steering_council
+  title: 2026-09-24 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-09-24-python-steering-council-meeting-summary/110164
+  source: discourse
+- section: merged_prs
+  title: Add `copyreg.Proxy` to help pickle weakly referenced objects
+  url: https://github.com/python/cpython/pull/160219
+  source: manual
+  metadata:
+    author: serhiy-storchaka
+    merged_at: '2026-11-27T08:11:56Z'
+- section: merged_prs
+  title: Preserve precision for `Decimal` and `Fraction` timestamp and timeout arguments
+  url: https://github.com/python/cpython/pull/139273
+  source: manual
+  metadata:
+    author: serhiy-storchaka
+    merged_at: '2026-11-30T09:29:51Z'
+- section: merged_prs
+  title: Speed up abstract base class checks with a lock-free cache
+  url: https://github.com/python/cpython/pull/162361
+  source: manual
+  metadata:
+    author: kumaraditya303
+    merged_at: '2026-11-26T05:15:20Z'
+- section: merged_prs
+  title: 'Support `Expect: 100-Continue` in `http.client`'
+  url: https://github.com/python/cpython/pull/133276
+  source: github
+  metadata:
+    author: IngridMorstrad
+    merged_at: '2026-11-12T06:45:14Z'
+- section: merged_prs
+  title: Change Tachyon’s binary profile format and drop support for older captures
+  url: https://github.com/python/cpython/pull/160313
+  source: github
+  metadata:
+    author: ivonastojanovic
+    merged_at: '2026-11-18T12:01:35Z'
+- section: merged_prs
+  title: Use function calls for reference counting across all Limited C API versions
+  url: https://github.com/python/cpython/pull/162120
+  source: manual
+  metadata:
+    author: vstinner
+    merged_at: '2026-11-20T12:44:44Z'
+- section: merged_prs
+  title: Look for `__main__` only inside the directory or ZIP file being run
+  url: https://github.com/python/cpython/pull/155256
+  source: manual
+  metadata:
+    author: serhiy-storchaka
+    merged_at: '2026-11-24T16:48:19Z'
+- section: merged_prs
+  title: Update bundled Expat to 2.11.0 for three security fixes
+  url: https://github.com/python/cpython/pull/162496
+  source: manual
+  metadata:
+    author: StanFromIreland
+    merged_at: '2026-11-23T21:17:03Z'
+- section: merged_prs
+  title: Reject unexpected plaintext during `imaplib` TLS upgrades
+  url: https://github.com/python/cpython/pull/160370
+  source: github
+  metadata:
+    author: JelleZijlstra
+    merged_at: '2026-11-10T16:50:51Z'
+- section: merged_prs
+  title: Prevent `urllib.request` from sending proxy credentials to origin servers
+  url: https://github.com/python/cpython/pull/158956
+  source: manual
+  metadata:
+    author: rajorin
+    merged_at: '2026-11-13T01:30:17Z'
+- section: merged_prs
+  title: Reject semicolons in `http.cookies` attributes other than `Comment`
+  url: https://github.com/python/cpython/pull/161711
+  source: github
+  metadata:
+    author: brettcs
+    merged_at: '2026-11-12T15:50:43Z'
+- section: discussions
+  title: 'PEP 671: Syntax for late-bound function argument defaults'
+  url: https://discuss.python.org/t/pep-671-syntax-for-late-bound-function-argument-defaults/110297
+  summary: 🆕 🔥 119 new replies · 1.9k views
+  source: discourse
+- section: discussions
+  title: Should Python ship the `test` package by default?
+  url: https://discuss.python.org/t/why-are-the-cpython-tests-shipped-as-part-of-the-stdlib/110269
+  summary: 🆕 🔥 28 new replies · 862 views
+  source: manual
+- section: discussions
+  title: Should embedders be able to link against the Stable ABI on Linux?
+  url: https://discuss.python.org/t/on-embedders-and-stable-abi/110197
+  summary: 🆕 🔥 22 new replies · 909 views
+  source: manual
+- section: discussions
+  title: 'PEP 849: More expressive type expressions'
+  url: https://discuss.python.org/t/pep-849-more-expressive-type-expressions/109189
+  summary: 🔥 12 new replies · 1.8k views
+  source: discourse
+- section: discussions
+  title: Who depends on `_pyio`?
+  url: https://discuss.python.org/t/does-anyone-have-a-hard-dependency-on-pyio-proposing-pep-399-exception/110202
+  summary: 🆕 8 new replies · 738 views
+  source: manual
+- section: musings
+  title: What GitHub’s new security advisory permissions mean for open source
+  url: https://sethmlarson.dev/github-security-advisory-permissions-sustainability
+  summary: By Seth Larson
+  source: blog
+  metadata:
+    author: Seth Larson
+- section: picks
+  title: Tim Peters (1952–2026)
+  url: https://discuss.python.org/t/in-memoriam-tim-peters-1952-2026/110028
+  source: manual
+- section: picks
+  title: The core team is looking for a host for its 2027 development sprint
+  url: https://discuss.python.org/t/finding-a-host-for-the-2027-core-development-sprint/110205
+  source: manual
+- section: picks
+  title: Steve Dower is stepping away from CPython at the end of the year
+  url: https://discuss.python.org/t/steve-stepping-away/110381
+  source: manual
+- section: events
+  title: 📋 PyTexas 2027 CFP deadline
+  url: https://www.pytexas.org/2027/
+  summary: Dec 11
+  source: python_deadlines
+  metadata:
+    date: '2026-12-11'
+- section: events
+  title: PyCon mini Tokyo 2026
+  url: https://pythonasia.org/blog/pycon-mini-tokyo-pythonasia-2026-conference/
+  summary: Dec 12
+  source: pycon_calendar
+  metadata:
+    date: '2026-12-12'
+- section: events
+  title: SciPy India 2026
+  url: https://scipy.in/2026/
+  summary: Dec 19–20
+  source: pycon_calendar
+  metadata:
+    date: '2026-12-19'
+- section: events
+  title: 📋 PyCon US 2027 CFP deadline
+  url: https://us.pycon.org/2027/speaking/guidelines/
+  summary: Dec 19
+  source: manual
+  metadata:
+    date: '2026-12-19'
+- section: events
+  title: 📋 PyCon DE 2027 CFP deadline
+  url: https://pycon.de/
+  summary: Dec 20
+  source: python_deadlines
+  metadata:
+    date: '2026-12-20'
+- section: events
+  title: 📋 Hamburg Python Pizza 2027 CFP deadline
+  url: https://hamburg.python.pizza/
+  summary: Jan 10
+  source: python_deadlines
+  metadata:
+    date: '2027-01-10'
+- section: events
+  title: 📋 PyCon Lithuania 2027 CFP deadline
+  url: https://pycon.lt/2027/
+  summary: Jan 13
+  source: manual
+  metadata:
+    date: '2027-01-13'
