@@ -12,8 +12,9 @@ editorial_notes: |
   The Steering Council [announced it would accept PEP 824](https://discuss.python.org/t/109161/93)
   once `??=` is removed from the proposal. The `??` operator uses the value on
   the right if the value on the left is `None`.
-  The Packaging Council [accepted PEP 847](https://discuss.python.org/t/108996/31)
-  to standardize error responses from package indexes. [PEP 671](https://discuss.python.org/t/110297)
+  The Packaging Council [accepted PEP 847](https://discuss.python.org/t/108996/31),
+  the first PEP it has approved. The proposal standardizes error responses from
+  package indexes. [PEP 671](https://discuss.python.org/t/110297)
   is back for discussion with its proposal for function defaults evaluated at call time.
 
   On CPython's main branch, `isinstance()` and `issubclass()` checks against
@@ -28,6 +29,8 @@ editorial_notes: |
 credits:
 - name: Savannah Ostrowski
   url: https://github.com/savannahostrowski
+- name: Hugo van Kemenade
+  url: https://github.com/hugovk
 items:
 - section: upcoming_releases
   title: Python 3.14.11
@@ -78,6 +81,13 @@ items:
   source: python_blog
   metadata:
     author: Nicole Harris
+- section: official_news
+  title: The PSF’s 2027 security roadmap for Python and PyPI
+  url: https://pyfound.blogspot.com/2026/11/psf-security-roadmap-2027.html
+  summary: By Seth Michael Larson
+  source: python_blog
+  metadata:
+    author: Seth Michael Larson
 - section: official_news
   title: How the PSF reduced risky GitHub Actions triggers across its repositories
   url: https://pyfound.blogspot.com/2026/11/de-fanging-dangerous-triggers-in-github.html
