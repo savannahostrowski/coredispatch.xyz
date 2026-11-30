@@ -125,25 +125,25 @@ items:
     status: New
     pr_url: https://github.com/python/peps/pull/5228
 - section: steering_council
-  title: 2027 Steering Council election dates
-  url: https://discuss.python.org/t/steering-council-nominations-are-now-open-2027-term/110139
-  summary: Voting runs December 2–16 AoE
-  source: discourse
-- section: steering_council
-  title: 2026-10-15 Python Steering Council meeting summary
-  url: https://discuss.python.org/t/2026-10-15-python-steering-council-meeting-summary/110275
-  source: discourse
-- section: steering_council
-  title: 2026-10-08 Python Steering Council meeting summary
-  url: https://discuss.python.org/t/2026-10-08-python-steering-council-meeting-summary/110194
+  title: 2026-09-24 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-09-24-python-steering-council-meeting-summary/110164
   source: discourse
 - section: steering_council
   title: 2026-10-01 Python Steering Council meeting summary
   url: https://discuss.python.org/t/2026-10-01-python-steering-council-meeting-summary/110190
   source: discourse
 - section: steering_council
-  title: 2026-09-24 Python Steering Council meeting summary
-  url: https://discuss.python.org/t/2026-09-24-python-steering-council-meeting-summary/110164
+  title: 2026-10-08 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-10-08-python-steering-council-meeting-summary/110194
+  source: discourse
+- section: steering_council
+  title: 2026-10-15 Python Steering Council meeting summary
+  url: https://discuss.python.org/t/2026-10-15-python-steering-council-meeting-summary/110275
+  source: discourse
+- section: steering_council
+  title: 2027 Steering Council election dates
+  url: https://discuss.python.org/t/steering-council-nominations-are-now-open-2027-term/110139
+  summary: Voting runs December 2–16 AoE
   source: discourse
 - section: merged_prs
   title: Add `copyreg.Proxy` to help pickle weakly referenced objects
