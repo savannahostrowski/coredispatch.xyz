@@ -43,7 +43,7 @@ export interface Item {
   section: string;
   title: string;
   url: string;
-  summary?: string;
+  summary: string;
   source: string;
   metadata?: Record<string, unknown>;
 }
