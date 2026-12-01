@@ -1,11 +1,11 @@
-const BUTTONDOWN_URL = "https://buttondown.com/api/emails/embed-subscribe/coredispatch";
+const KIT_SIGNUP_URL = "https://app.kit.com/forms/10269868/subscriptions";
 
 export default function SubscribeForm() {
   return (
-    <form action={BUTTONDOWN_URL} method="post" className="flex flex-wrap gap-2">
+    <form action={KIT_SIGNUP_URL} method="post" className="flex flex-wrap gap-2">
       <input
         type="email"
-        name="email"
+        name="email_address"
         required
         placeholder="you@example.com"
         className="flex-999 max-w-full rounded-lg border border-border bg-surface px-3.5 py-2 text-sm placeholder:text-muted/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/20 transition-all"

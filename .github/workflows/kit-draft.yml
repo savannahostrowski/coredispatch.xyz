@@ -1,0 +1,49 @@
+name: Prepare Kit draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: Published Core Dispatch edition number
+        required: true
+        type: string
+      create_draft:
+        description: Create a private draft in Kit (unchecked only reads RSS)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kit-draft
+
+jobs:
+  draft:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: backend
+      EDITIONS_DIR: editions
+      SITE_URL: https://coredispatch.xyz
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
+
+      - name: Check the published RSS edition
+        if: '!inputs.create_draft'
+        env:
+          EDITION: ${{ inputs.edition }}
+        run: uv run --project backend --locked --no-dev python scripts/kit_draft.py -- "$EDITION"
+
+      - name: Create a private Kit draft
+        if: inputs.create_draft
+        env:
+          EDITION: ${{ inputs.edition }}
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: uv run --project backend --locked --no-dev python scripts/kit_draft.py --create-draft -- "$EDITION"
