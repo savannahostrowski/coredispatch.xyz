@@ -41,7 +41,9 @@ This fetches data from all sources and writes a YAML file to `drafts/`. Preview 
 
 ## Publishing Workflow
 
-Every other Friday, a new edition's skeleton is generated automatically by GitHub Actions and pushed to a `dispatch/<number>` branch. Editors check out the branch, review, add notes and picks, and take a solid editorial pass. Once the draft is ready (usually by the following Thursday), the file is moved from `drafts/` to `editions/` and the branch is merged into `main` to publish. Buttondown picks up the new edition via RSS and sends it to subscribers.
+Every other Friday, a new edition's skeleton is generated automatically by GitHub Actions and pushed to a `dispatch/<number>` branch. Editors check out the branch, review, add notes and picks, and take a solid editorial pass. Once the draft is ready (usually by the following Thursday), the file is moved from `drafts/` to `editions/` and the branch is merged into `main` to publish.
+
+After deployment, run **Prepare Kit draft** in GitHub Actions on `main`. Enter the edition number and select **Create a private draft in Kit** to create a draft with the full RSS content. Review the draft and recipient count in Kit before sending the email.
 
 ## Content
 
