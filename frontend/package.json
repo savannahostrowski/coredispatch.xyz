@@ -14,10 +14,10 @@
     "lint": "astro check"
   },
   "dependencies": {
-    "@astrojs/react": "^7.1.9",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/react": "^7.1.11",
+    "@astrojs/sitemap": "^3.7.8",
     "@astrojs/tailwind": "^6.0.2",
-    "astro": "^7.4.13",
+    "astro": "^7.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
@@ -28,8 +28,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.7",
-    "@types/react": "^19.3.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0"
   }
 }
